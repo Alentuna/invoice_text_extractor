@@ -1,0 +1,6 @@
+sarvamai
+python-dotenv
+beautifulsoup4
+pandas
+openai
+lxml
